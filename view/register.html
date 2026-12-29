@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Register | Eduvora</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth">
+  <aside class="brand">
+    <div class="brand-content">
+      <img src="images/cap.svg" alt="">
+      <p class="brand-name">Eduvora</p>
+      <p>An AI-Powered Intelligent Learning<br>Management System</p>
+    </div>
+  </aside>
+  <main class="auth-main">
+    <form class="auth-form" action="verify-email.html">
+      <h1>Register</h1>
+      <div class="row">
+        <input type="text" name="first_name" placeholder="First Name" aria-label="First Name" >
+        <input type="text" name="last_name" placeholder="Last Name" aria-label="Last Name" >
+      </div>
+      <input type="text" name="username" placeholder="Username" aria-label="Username" >
+      <input type="email" name="email" placeholder="Email address" aria-label="Email address" >
+      <input type="password" name="password" placeholder="Password" aria-label="Password" >
+      <ul class="rules">
+        <li class="met">✓ 8+ characters</li>
+        <li>✗ Number</li>
+        <li class="met">✓ Uppercase letter</li>
+        <li>✗ Uppercase letter</li>
+      </ul>
+      <input type="password" name="confirm_password" placeholder="Confirm password" aria-label="Confirm password" >
+      <div class="captcha">
+        <label><input type="checkbox"> I'm not a robot</label>
+        <span><img src="images/recaptcha.svg" alt="">reCAPTCHA<br><small>Privacy - Terms</small></span>
+      </div>
+      <button type="submit">Register</button>
+      <p class="center">Already have an account? <a href="login.html">Log in</a></p>
+    </form>
+  </main>
+</body>
+</html>

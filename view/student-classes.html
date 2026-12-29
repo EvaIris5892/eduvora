@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Classes | Eduvora</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="app">
+  <aside class="sidebar">
+    <div class="logo"><img src="images/menu.svg" alt="Menu">Eduvora</div>
+    <nav>
+      <a href="student-dashboard.html">Dashboard</a>
+      <a href="student-classes.html" class="active">My Classes</a>
+      <a href="#">Learning Materials</a>
+    </nav>
+    <div class="user"><strong>Juan Dela Cruz</strong><span>@juandelacruz123</span></div>
+  </aside>
+  <div class="content">
+    <header class="topbar">
+      <input class="search" type="search" placeholder="Search" aria-label="Search">
+      <div class="actions">
+        <a href="#"><img src="images/plus.svg" alt="Add"></a>
+        <a href="#"><img src="images/bell.svg" alt="Notifications"></a>
+      </div>
+    </header>
+    <main>
+      <div class="heading"><h1>My Classes</h1><a href="#">+ Add class</a></div>
+      <section class="class-grid">
+        <article class="card class-card">
+          <h2><a href="class-modules.html">Linear Algebra</a></h2>
+          <p>BSCS 2A<br>Paulo Macapagal</p>
+          <button type="button" class="more" aria-label="More options">•••</button>
+        </article>
+        <article class="card class-card">
+          <h2><a href="class-modules.html">Web Development</a></h2>
+          <p>BSCS 2A<br>Cynthia Ocampo</p>
+          <button type="button" class="more" aria-label="More options">•••</button>
+        </article>
+        <article class="card class-card">
+          <h2><a href="class-modules.html">Software Engineering I</a></h2>
+          <p>BSCS 2A<br>Jacob Suarez</p>
+          <button type="button" class="more" aria-label="More options">•••</button>
+        </article>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
